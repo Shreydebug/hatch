@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="shot-title-sift-2">
+  <title id="shot-title-sift-2">Sample interface study 2 for Sift</title>
+  <rect width="1600" height="1000" fill="#172017"/>
+  <rect x="70" y="70" width="1460" height="860" fill="#101410" stroke="#e8f5d8" stroke-width="2"/>
+  <rect x="70" y="70" width="1460" height="58" fill="#e8f5d8"/>
+  <circle cx="104" cy="99" r="7" fill="#101410" opacity="0.8"/>
+  <circle cx="128" cy="99" r="7" fill="#101410" opacity="0.55"/>
+  <circle cx="152" cy="99" r="7" fill="#101410" opacity="0.35"/>
+  <text x="196" y="105" fill="#101410" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="3" opacity="0.9">SIFT / SAMPLE VIEW 02</text>
+  <text x="1496" y="105" text-anchor="end" fill="#101410" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.6">HATCH</text>
+  
+  <g transform="translate(120 200) scale(0.92)">
+        <g transform="translate(90 30)">
+          <polygon points="160,110 690,70 790,560 250,640" fill="#21301f" opacity="0.7"/>
+          <polygon points="230,80 760,120 700,610 170,560" fill="#172017" opacity="0.8"/>
+          <polygon points="300,130 720,90 760,520 280,610" fill="#101410" stroke="#e8f5d8" stroke-width="2"/>
+          <line x1="350" y1="220" x2="680" y2="200" stroke="#a8ff60" stroke-width="7"/>
+          <line x1="350" y1="266" x2="650" y2="250" stroke="#e8f5d8" stroke-width="3" opacity="0.5"/>
+          <line x1="350" y1="310" x2="700" y2="292" stroke="#e8f5d8" stroke-width="3" opacity="0.35"/>
+          <line x1="350" y1="354" x2="600" y2="340" stroke="#e8f5d8" stroke-width="3" opacity="0.35"/>
+          <circle cx="700" cy="150" r="16" fill="#a8ff60"/>
+          <path d="M 360 450 C 430 410 520 480 640 430" stroke="#e8f5d8" fill="none" stroke-width="3" opacity="0.55"/>
+        </g></g>
+  <text x="120" y="900" fill="#e8f5d8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.55">SAMPLE INTERFACE STUDY / 04.2 — NOT A CUSTOMER DATASET</text>
+  <line x1="120" y1="866" x2="1480" y2="866" stroke="#e8f5d8" stroke-width="1" opacity="0.3"/>
+</svg>

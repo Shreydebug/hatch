@@ -1,0 +1,35 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# next
+.next/
+out/
+next-env.d.ts
+
+# production
+build/
+dist/
+
+# local env
+.env
+.env.local
+.env.*.local
+
+# local data / storage
+.data/
+.uploads/
+*.log
+npm-debug.log*
+
+# test
+coverage/
+.vitest/
+
+# system
+.DS_Store
+Thumbs.db
+
+# typescript
+*.tsbuildinfo

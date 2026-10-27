@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="shot-title-paper-radio-2">
+  <title id="shot-title-paper-radio-2">Sample interface study 2 for Paper Radio</title>
+  <rect width="1600" height="1000" fill="#3a2930"/>
+  <rect x="70" y="70" width="1460" height="860" fill="#2a1d22" stroke="#f5e6e8" stroke-width="2"/>
+  <rect x="70" y="70" width="1460" height="58" fill="#f5e6e8"/>
+  <circle cx="104" cy="99" r="7" fill="#2a1d22" opacity="0.8"/>
+  <circle cx="128" cy="99" r="7" fill="#2a1d22" opacity="0.55"/>
+  <circle cx="152" cy="99" r="7" fill="#2a1d22" opacity="0.35"/>
+  <text x="196" y="105" fill="#2a1d22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="3" opacity="0.9">PAPER RADIO / SAMPLE VIEW 02</text>
+  <text x="1496" y="105" text-anchor="end" fill="#2a1d22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.6">HATCH</text>
+  
+  <g transform="translate(120 200) scale(0.92)">
+        <g transform="translate(100 40)">
+          <circle cx="420" cy="430" r="80" fill="#d98a9a"/>
+          <path d="M 330 340 A 130 130 0 0 0 330 520" stroke="#f5e6e8" fill="none" stroke-width="4" opacity="0.8"/>
+          <path d="M 270 280 A 220 220 0 0 0 270 580" stroke="#f5e6e8" fill="none" stroke-width="3" opacity="0.55"/>
+          <path d="M 210 220 A 310 310 0 0 0 210 640" stroke="#f5e6e8" fill="none" stroke-width="3" opacity="0.32"/>
+          <path d="M 510 340 A 130 130 0 0 1 510 520" stroke="#f5e6e8" fill="none" stroke-width="4" opacity="0.8"/>
+          <path d="M 570 280 A 220 220 0 0 1 570 580" stroke="#f5e6e8" fill="none" stroke-width="3" opacity="0.55"/>
+          <path d="M 630 220 A 310 310 0 0 1 630 640" stroke="#f5e6e8" fill="none" stroke-width="3" opacity="0.32"/>
+          <line x1="420" y1="120" x2="420" y2="350" stroke="#f5e6e8" stroke-width="4"/>
+          <circle cx="420" cy="110" r="10" fill="#f5e6e8"/>
+          <rect x="700" y="180" width="240" height="120" fill="#3a2930" stroke="#f5e6e8" stroke-width="2"/>
+          <line x1="724" y1="218" x2="914" y2="218" stroke="#d98a9a" stroke-width="5"/>
+          <line x1="724" y1="248" x2="870" y2="248" stroke="#f5e6e8" stroke-width="2" opacity="0.45"/>
+          <line x1="724" y1="276" x2="900" y2="276" stroke="#f5e6e8" stroke-width="2" opacity="0.3"/>
+        </g></g>
+  <text x="120" y="900" fill="#f5e6e8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.55">SAMPLE INTERFACE STUDY / 12.2 — NOT A CUSTOMER DATASET</text>
+  <line x1="120" y1="866" x2="1480" y2="866" stroke="#f5e6e8" stroke-width="1" opacity="0.3"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="shot-title-fold-2">
+  <title id="shot-title-fold-2">Sample interface study 2 for Fold</title>
+  <rect width="1600" height="1000" fill="#fbf7f0"/>
+  <rect x="70" y="70" width="1460" height="860" fill="#f2eadf" stroke="#211b16" stroke-width="2"/>
+  <rect x="70" y="70" width="1460" height="58" fill="#211b16"/>
+  <circle cx="104" cy="99" r="7" fill="#f2eadf" opacity="0.8"/>
+  <circle cx="128" cy="99" r="7" fill="#f2eadf" opacity="0.55"/>
+  <circle cx="152" cy="99" r="7" fill="#f2eadf" opacity="0.35"/>
+  <text x="196" y="105" fill="#f2eadf" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="3" opacity="0.9">FOLD / SAMPLE VIEW 02</text>
+  <text x="1496" y="105" text-anchor="end" fill="#f2eadf" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.6">HATCH</text>
+  
+  <g transform="translate(120 200) scale(0.92)">
+        <g transform="translate(80 30)">
+          <polygon points="200,120 760,120 480,470" fill="#d9c8b8" stroke="#211b16" stroke-width="2"/>
+          <polygon points="480,470 760,120 760,620" fill="#fbf7f0" stroke="#211b16" stroke-width="2"/>
+          <polygon points="200,120 480,470 200,620" fill="#e0472f" opacity="0.85"/>
+          <polygon points="200,620 480,470 760,620 480,730" fill="#f2eadf" stroke="#211b16" stroke-width="2"/>
+          <line x1="260" y1="200" x2="430" y2="200" stroke="#211b16" stroke-width="4" opacity="0.65"/>
+          <line x1="300" y1="250" x2="440" y2="250" stroke="#211b16" stroke-width="3" opacity="0.4"/>
+          <line x1="530" y1="220" x2="690" y2="220" stroke="#211b16" stroke-width="3" opacity="0.5"/>
+          <circle cx="480" cy="470" r="13" fill="#211b16"/>
+        </g></g>
+  <text x="120" y="900" fill="#211b16" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.55">SAMPLE INTERFACE STUDY / 08.2 — NOT A CUSTOMER DATASET</text>
+  <line x1="120" y1="866" x2="1480" y2="866" stroke="#211b16" stroke-width="1" opacity="0.3"/>
+</svg>

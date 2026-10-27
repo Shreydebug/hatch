@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="cover-title-sift">
+  <title id="cover-title-sift">Sample cover for Sift</title>
+  <rect width="1600" height="1000" fill="#101410"/>
+  <line x1="0" y1="0" x2="0" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="80" y1="0" x2="80" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="160" y1="0" x2="160" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="240" y1="0" x2="240" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="320" y1="0" x2="320" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="400" y1="0" x2="400" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="480" y1="0" x2="480" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="560" y1="0" x2="560" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="640" y1="0" x2="640" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="720" y1="0" x2="720" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="800" y1="0" x2="800" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="880" y1="0" x2="880" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="960" y1="0" x2="960" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="1040" y1="0" x2="1040" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="1120" y1="0" x2="1120" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="1200" y1="0" x2="1200" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="1280" y1="0" x2="1280" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="1360" y1="0" x2="1360" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="1440" y1="0" x2="1440" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="1520" y1="0" x2="1520" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="1600" y1="0" x2="1600" y2="1000" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="0" y1="0" x2="1600" y2="0" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="0" y1="80" x2="1600" y2="80" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="0" y1="160" x2="1600" y2="160" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="0" y1="240" x2="1600" y2="240" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="0" y1="320" x2="1600" y2="320" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="0" y1="400" x2="1600" y2="400" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="0" y1="480" x2="1600" y2="480" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="0" y1="560" x2="1600" y2="560" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="0" y1="640" x2="1600" y2="640" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="0" y1="720" x2="1600" y2="720" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="0" y1="800" x2="1600" y2="800" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="0" y1="880" x2="1600" y2="880" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/><line x1="0" y1="960" x2="1600" y2="960" stroke="#e8f5d8" stroke-width="1" opacity="0.06"/>
+  <line x1="520" y1="90" x2="520" y2="910" stroke="#e8f5d8" stroke-width="1" opacity="0.22"/>
+  <g transform="translate(560 170)">
+        <g transform="translate(90 30)">
+          <polygon points="160,110 690,70 790,560 250,640" fill="#21301f" opacity="0.7"/>
+          <polygon points="230,80 760,120 700,610 170,560" fill="#172017" opacity="0.8"/>
+          <polygon points="300,130 720,90 760,520 280,610" fill="#101410" stroke="#e8f5d8" stroke-width="2"/>
+          <line x1="350" y1="220" x2="680" y2="200" stroke="#a8ff60" stroke-width="7"/>
+          <line x1="350" y1="266" x2="650" y2="250" stroke="#e8f5d8" stroke-width="3" opacity="0.5"/>
+          <line x1="350" y1="310" x2="700" y2="292" stroke="#e8f5d8" stroke-width="3" opacity="0.35"/>
+          <line x1="350" y1="354" x2="600" y2="340" stroke="#e8f5d8" stroke-width="3" opacity="0.35"/>
+          <circle cx="700" cy="150" r="16" fill="#a8ff60"/>
+          <path d="M 360 450 C 430 410 520 480 640 430" stroke="#e8f5d8" fill="none" stroke-width="3" opacity="0.55"/>
+        </g></g>
+  <g transform="translate(96 76)">
+    <path d="M 0 0 L 34 0 M 0 0 L 0 34" stroke="#e8f5d8" stroke-width="2"/>
+    <path d="M 34 34 L 34 0 M 34 34 L 0 34" stroke="#e8f5d8" stroke-width="2" opacity="0.35"/>
+    <circle cx="17" cy="17" r="3" fill="#a8ff60"/>
+  </g>
+  <text x="150" y="102" fill="#e8f5d8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" letter-spacing="5" opacity="0.72">HATCH / SAMPLE 04</text>
+  <text x="1496" y="102" text-anchor="end" fill="#e8f5d8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3" opacity="0.5">NOT USER UPLOADED</text>
+  <text x="96" y="800" fill="#e8f5d8" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="600" letter-spacing="-4">Sift</text>
+  <text x="100" y="858" fill="#e8f5d8" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" opacity="0.82">Research with receipts.</text>
+  <line x1="96" y1="900" x2="470" y2="900" stroke="#e8f5d8" stroke-width="1" opacity="0.35"/>
+  <text x="96" y="936" fill="#e8f5d8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.5">BUILD. SHARE. EVOLVE.</text>
+</svg>

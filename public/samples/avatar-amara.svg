@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-labelledby="avatar-title-amara">
+  <title id="avatar-title-amara">Sample avatar for amara</title>
+  <rect width="240" height="240" fill="#d7e4c7"/>
+  <circle cx="120" cy="120" r="82" fill="none" stroke="#1c2a16" stroke-width="1.5" opacity="0.28"/>
+  <circle cx="120" cy="120" r="58" fill="#6f8f4a" opacity="0.9"/>
+  <text x="120" y="132" text-anchor="middle" fill="#1c2a16" font-family="Helvetica, Arial, sans-serif" font-size="42" font-weight="600" letter-spacing="-2">AO</text>
+  <path d="M 20 20 L 44 20 M 20 20 L 20 44" stroke="#1c2a16" stroke-width="2" opacity="0.7"/>
+  <path d="M 220 220 L 196 220 M 220 220 L 220 196" stroke="#1c2a16" stroke-width="2" opacity="0.7"/>
+</svg>

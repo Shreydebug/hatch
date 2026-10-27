@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="shot-title-fold-1">
+  <title id="shot-title-fold-1">Sample interface study 1 for Fold</title>
+  <rect width="1600" height="1000" fill="#f2eadf"/>
+  <rect x="70" y="70" width="1460" height="860" fill="#fbf7f0" stroke="#211b16" stroke-width="2"/>
+  <rect x="70" y="70" width="1460" height="58" fill="#211b16"/>
+  <circle cx="104" cy="99" r="7" fill="#f2eadf" opacity="0.8"/>
+  <circle cx="128" cy="99" r="7" fill="#f2eadf" opacity="0.55"/>
+  <circle cx="152" cy="99" r="7" fill="#f2eadf" opacity="0.35"/>
+  <text x="196" y="105" fill="#f2eadf" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="3" opacity="0.9">FOLD / SAMPLE VIEW 01</text>
+  <text x="1496" y="105" text-anchor="end" fill="#f2eadf" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.6">HATCH</text>
+  <rect x="70" y="128" width="300" height="802" fill="#d9c8b8" stroke="#211b16" stroke-width="2"/>
+         <line x1="104" y1="188" x2="320" y2="188" stroke="#211b16" stroke-width="4" opacity="0.7"/>
+         <line x1="104" y1="226" x2="270" y2="226" stroke="#211b16" stroke-width="2" opacity="0.35"/>
+         <line x1="104" y1="258" x2="290" y2="258" stroke="#211b16" stroke-width="2" opacity="0.35"/>
+         <line x1="104" y1="290" x2="240" y2="290" stroke="#211b16" stroke-width="2" opacity="0.35"/>
+         <rect x="104" y="350" width="228" height="64" fill="#e0472f" opacity="0.9"/>
+         <line x1="126" y1="382" x2="300" y2="382" stroke="#f2eadf" stroke-width="4"/>
+         <line x1="104" y1="470" x2="300" y2="470" stroke="#211b16" stroke-width="2" opacity="0.3"/>
+         <line x1="104" y1="504" x2="260" y2="504" stroke="#211b16" stroke-width="2" opacity="0.3"/>
+         <line x1="104" y1="538" x2="286" y2="538" stroke="#211b16" stroke-width="2" opacity="0.3"/>
+         <circle cx="120" cy="850" r="18" fill="#e0472f"/>
+         <line x1="152" y1="844" x2="280" y2="844" stroke="#211b16" stroke-width="2" opacity="0.4"/>
+         <line x1="152" y1="862" x2="240" y2="862" stroke="#211b16" stroke-width="2" opacity="0.25"/>
+  <g transform="translate(430 190) scale(0.72)">
+        <g transform="translate(80 30)">
+          <polygon points="200,120 760,120 480,470" fill="#d9c8b8" stroke="#211b16" stroke-width="2"/>
+          <polygon points="480,470 760,120 760,620" fill="#fbf7f0" stroke="#211b16" stroke-width="2"/>
+          <polygon points="200,120 480,470 200,620" fill="#e0472f" opacity="0.85"/>
+          <polygon points="200,620 480,470 760,620 480,730" fill="#f2eadf" stroke="#211b16" stroke-width="2"/>
+          <line x1="260" y1="200" x2="430" y2="200" stroke="#211b16" stroke-width="4" opacity="0.65"/>
+          <line x1="300" y1="250" x2="440" y2="250" stroke="#211b16" stroke-width="3" opacity="0.4"/>
+          <line x1="530" y1="220" x2="690" y2="220" stroke="#211b16" stroke-width="3" opacity="0.5"/>
+          <circle cx="480" cy="470" r="13" fill="#211b16"/>
+        </g></g>
+  <text x="430" y="880" fill="#211b16" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.55">SAMPLE INTERFACE STUDY / 08.1 — NOT A CUSTOMER DATASET</text>
+  <line x1="430" y1="846" x2="1490" y2="846" stroke="#211b16" stroke-width="1" opacity="0.3"/>
+</svg>

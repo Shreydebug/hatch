@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-labelledby="avatar-title-mira">
+  <title id="avatar-title-mira">Sample avatar for mira</title>
+  <rect width="240" height="240" fill="#ead6c8"/>
+  <circle cx="120" cy="120" r="82" fill="none" stroke="#2a1b14" stroke-width="1.5" opacity="0.28"/>
+  <circle cx="120" cy="120" r="58" fill="#c26a45" opacity="0.9"/>
+  <text x="120" y="132" text-anchor="middle" fill="#2a1b14" font-family="Helvetica, Arial, sans-serif" font-size="42" font-weight="600" letter-spacing="-2">MC</text>
+  <path d="M 20 20 L 44 20 M 20 20 L 20 44" stroke="#2a1b14" stroke-width="2" opacity="0.7"/>
+  <path d="M 220 220 L 196 220 M 220 220 L 220 196" stroke="#2a1b14" stroke-width="2" opacity="0.7"/>
+</svg>

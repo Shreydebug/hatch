@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="shot-title-orbit-2">
+  <title id="shot-title-orbit-2">Sample interface study 2 for Orbit</title>
+  <rect width="1600" height="1000" fill="#fbf6ef"/>
+  <rect x="70" y="70" width="1460" height="860" fill="#f0e7dd" stroke="#1b1b2b" stroke-width="2"/>
+  <rect x="70" y="70" width="1460" height="58" fill="#1b1b2b"/>
+  <circle cx="104" cy="99" r="7" fill="#f0e7dd" opacity="0.8"/>
+  <circle cx="128" cy="99" r="7" fill="#f0e7dd" opacity="0.55"/>
+  <circle cx="152" cy="99" r="7" fill="#f0e7dd" opacity="0.35"/>
+  <text x="196" y="105" fill="#f0e7dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="3" opacity="0.9">ORBIT / SAMPLE VIEW 02</text>
+  <text x="1496" y="105" text-anchor="end" fill="#f0e7dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.6">HATCH</text>
+  
+  <g transform="translate(120 200) scale(0.92)">
+        <g transform="translate(80 40)">
+          <ellipse cx="470" cy="330" rx="400" ry="150" stroke="#1b1b2b" fill="none" stroke-width="2" transform="rotate(-18 470 330)" opacity="0.65"/>
+          <ellipse cx="470" cy="330" rx="330" ry="220" stroke="#1b1b2b" fill="none" stroke-width="2" transform="rotate(22 470 330)" opacity="0.45"/>
+          <ellipse cx="470" cy="330" rx="210" ry="330" stroke="#1b1b2b" fill="none" stroke-width="2" transform="rotate(-8 470 330)" opacity="0.3"/>
+          <circle cx="470" cy="330" r="54" fill="#d95f4b"/>
+          <circle cx="790" cy="220" r="18" fill="#1b1b2b"/>
+          <circle cx="220" cy="500" r="12" fill="#1b1b2b"/>
+          <rect x="560" y="500" width="260" height="120" fill="#fbf6ef" stroke="#1b1b2b" stroke-width="2"/>
+          <line x1="584" y1="534" x2="790" y2="534" stroke="#1b1b2b" stroke-width="2" opacity="0.45"/>
+          <line x1="584" y1="562" x2="748" y2="562" stroke="#d95f4b" stroke-width="6"/>
+          <line x1="584" y1="590" x2="700" y2="590" stroke="#1b1b2b" stroke-width="2" opacity="0.35"/>
+        </g></g>
+  <text x="120" y="900" fill="#1b1b2b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.55">SAMPLE INTERFACE STUDY / 03.2 — NOT A CUSTOMER DATASET</text>
+  <line x1="120" y1="866" x2="1480" y2="866" stroke="#1b1b2b" stroke-width="1" opacity="0.3"/>
+</svg>

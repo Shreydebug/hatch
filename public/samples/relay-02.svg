@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="shot-title-relay-2">
+  <title id="shot-title-relay-2">Sample interface study 2 for Relay</title>
+  <rect width="1600" height="1000" fill="#10263b"/>
+  <rect x="70" y="70" width="1460" height="860" fill="#0b1b2b" stroke="#e9f2f7" stroke-width="2"/>
+  <rect x="70" y="70" width="1460" height="58" fill="#e9f2f7"/>
+  <circle cx="104" cy="99" r="7" fill="#0b1b2b" opacity="0.8"/>
+  <circle cx="128" cy="99" r="7" fill="#0b1b2b" opacity="0.55"/>
+  <circle cx="152" cy="99" r="7" fill="#0b1b2b" opacity="0.35"/>
+  <text x="196" y="105" fill="#0b1b2b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="3" opacity="0.9">RELAY / SAMPLE VIEW 02</text>
+  <text x="1496" y="105" text-anchor="end" fill="#0b1b2b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.6">HATCH</text>
+  
+  <g transform="translate(120 200) scale(0.92)">
+        <g transform="translate(120 60)">
+          <circle cx="420" cy="330" r="40" fill="#3d8bfd"/>
+          <circle cx="420" cy="330" r="130" stroke="#e9f2f7" fill="none" stroke-width="3" opacity="0.7"/>
+          <circle cx="420" cy="330" r="230" stroke="#e9f2f7" fill="none" stroke-width="3" opacity="0.5"/>
+          <circle cx="420" cy="330" r="330" stroke="#e9f2f7" fill="none" stroke-width="3" opacity="0.3"/>
+          <circle cx="420" cy="330" r="430" stroke="#e9f2f7" fill="none" stroke-width="3" opacity="0.18"/>
+          <path d="M 420 330 L 790 140" stroke="#e9f2f7" fill="none" stroke-width="2" opacity="0.7"/>
+          <path d="M 420 330 L 180 620" stroke="#e9f2f7" fill="none" stroke-width="2" opacity="0.5"/>
+          <circle cx="790" cy="140" r="11" fill="#e9f2f7"/>
+          <circle cx="180" cy="620" r="11" fill="#3d8bfd"/>
+          <rect x="610" y="430" width="210" height="86" fill="#10263b" stroke="#e9f2f7" stroke-width="2"/>
+          <line x1="632" y1="462" x2="790" y2="462" stroke="#3d8bfd" stroke-width="5"/>
+          <line x1="632" y1="490" x2="748" y2="490" stroke="#e9f2f7" stroke-width="2" opacity="0.5"/>
+        </g></g>
+  <text x="120" y="900" fill="#e9f2f7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.55">SAMPLE INTERFACE STUDY / 02.2 — NOT A CUSTOMER DATASET</text>
+  <line x1="120" y1="866" x2="1480" y2="866" stroke="#e9f2f7" stroke-width="1" opacity="0.3"/>
+</svg>

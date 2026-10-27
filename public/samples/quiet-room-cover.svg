@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="cover-title-quiet-room">
+  <title id="cover-title-quiet-room">Sample cover for The Quiet Room</title>
+  <rect width="1600" height="1000" fill="#d9d7d1"/>
+  <line x1="0" y1="0" x2="0" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="80" y1="0" x2="80" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="160" y1="0" x2="160" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="240" y1="0" x2="240" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="320" y1="0" x2="320" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="400" y1="0" x2="400" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="480" y1="0" x2="480" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="560" y1="0" x2="560" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="640" y1="0" x2="640" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="720" y1="0" x2="720" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="800" y1="0" x2="800" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="880" y1="0" x2="880" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="960" y1="0" x2="960" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="1040" y1="0" x2="1040" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="1120" y1="0" x2="1120" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="1200" y1="0" x2="1200" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="1280" y1="0" x2="1280" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="1360" y1="0" x2="1360" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="1440" y1="0" x2="1440" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="1520" y1="0" x2="1520" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="1600" y1="0" x2="1600" y2="1000" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="0" y1="0" x2="1600" y2="0" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="0" y1="80" x2="1600" y2="80" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="0" y1="160" x2="1600" y2="160" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="0" y1="240" x2="1600" y2="240" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="0" y1="320" x2="1600" y2="320" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="0" y1="400" x2="1600" y2="400" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="0" y1="480" x2="1600" y2="480" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="0" y1="560" x2="1600" y2="560" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="0" y1="640" x2="1600" y2="640" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="0" y1="720" x2="1600" y2="720" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="0" y1="800" x2="1600" y2="800" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="0" y1="880" x2="1600" y2="880" stroke="#222222" stroke-width="1" opacity="0.06"/><line x1="0" y1="960" x2="1600" y2="960" stroke="#222222" stroke-width="1" opacity="0.06"/>
+  <line x1="520" y1="90" x2="520" y2="910" stroke="#222222" stroke-width="1" opacity="0.22"/>
+  <g transform="translate(560 170)">
+        <g transform="translate(100 40)">
+          <rect x="170" y="100" width="620" height="560" fill="#e9e7e1" stroke="#222222" stroke-width="2" stroke-dasharray="12 12"/>
+          <line x1="170" y1="100" x2="790" y2="660" stroke="#222222" stroke-width="2" opacity="0.25"/>
+          <line x1="790" y1="100" x2="170" y2="660" stroke="#222222" stroke-width="2" opacity="0.25"/>
+          <rect x="300" y="240" width="360" height="220" fill="#c8c5be" stroke="#222222" stroke-width="2"/>
+          <line x1="332" y1="292" x2="620" y2="292" stroke="#777777" stroke-width="5"/>
+          <line x1="332" y1="330" x2="580" y2="330" stroke="#222222" stroke-width="2" opacity="0.45"/>
+          <line x1="332" y1="364" x2="600" y2="364" stroke="#222222" stroke-width="2" opacity="0.3"/>
+          <text x="480" y="540" text-anchor="middle" fill="#222222" font-family="ui-monospace, monospace" font-size="16" letter-spacing="4" opacity="0.6">UNPUBLISHED</text>
+        </g></g>
+  <g transform="translate(96 76)">
+    <path d="M 0 0 L 34 0 M 0 0 L 0 34" stroke="#222222" stroke-width="2"/>
+    <path d="M 34 34 L 34 0 M 34 34 L 0 34" stroke="#222222" stroke-width="2" opacity="0.35"/>
+    <circle cx="17" cy="17" r="3" fill="#777777"/>
+  </g>
+  <text x="150" y="102" fill="#222222" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" letter-spacing="5" opacity="0.72">HATCH / SAMPLE 11</text>
+  <text x="1496" y="102" text-anchor="end" fill="#222222" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3" opacity="0.5">NOT USER UPLOADED</text>
+  <text x="96" y="790" fill="#222222" font-family="Helvetica, Arial, sans-serif" font-size="76" font-weight="600" letter-spacing="-4">The Quiet Room</text>
+  <text x="100" y="858" fill="#222222" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" opacity="0.82">Work before it is ready.</text>
+  <line x1="96" y1="900" x2="470" y2="900" stroke="#222222" stroke-width="1" opacity="0.35"/>
+  <text x="96" y="936" fill="#222222" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.5">BUILD. SHARE. EVOLVE.</text>
+</svg>

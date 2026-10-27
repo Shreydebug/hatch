@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="shot-title-drift-1">
+  <title id="shot-title-drift-1">Sample interface study 1 for Drift</title>
+  <rect width="1600" height="1000" fill="#071b24"/>
+  <rect x="70" y="70" width="1460" height="860" fill="#0c2a36" stroke="#dff7f7" stroke-width="2"/>
+  <rect x="70" y="70" width="1460" height="58" fill="#dff7f7"/>
+  <circle cx="104" cy="99" r="7" fill="#071b24" opacity="0.8"/>
+  <circle cx="128" cy="99" r="7" fill="#071b24" opacity="0.55"/>
+  <circle cx="152" cy="99" r="7" fill="#071b24" opacity="0.35"/>
+  <text x="196" y="105" fill="#071b24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="3" opacity="0.9">DRIFT / SAMPLE VIEW 01</text>
+  <text x="1496" y="105" text-anchor="end" fill="#071b24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.6">HATCH</text>
+  <rect x="70" y="128" width="300" height="802" fill="#12404d" stroke="#dff7f7" stroke-width="2"/>
+         <line x1="104" y1="188" x2="320" y2="188" stroke="#dff7f7" stroke-width="4" opacity="0.7"/>
+         <line x1="104" y1="226" x2="270" y2="226" stroke="#dff7f7" stroke-width="2" opacity="0.35"/>
+         <line x1="104" y1="258" x2="290" y2="258" stroke="#dff7f7" stroke-width="2" opacity="0.35"/>
+         <line x1="104" y1="290" x2="240" y2="290" stroke="#dff7f7" stroke-width="2" opacity="0.35"/>
+         <rect x="104" y="350" width="228" height="64" fill="#4fd1c5" opacity="0.9"/>
+         <line x1="126" y1="382" x2="300" y2="382" stroke="#071b24" stroke-width="4"/>
+         <line x1="104" y1="470" x2="300" y2="470" stroke="#dff7f7" stroke-width="2" opacity="0.3"/>
+         <line x1="104" y1="504" x2="260" y2="504" stroke="#dff7f7" stroke-width="2" opacity="0.3"/>
+         <line x1="104" y1="538" x2="286" y2="538" stroke="#dff7f7" stroke-width="2" opacity="0.3"/>
+         <circle cx="120" cy="850" r="18" fill="#4fd1c5"/>
+         <line x1="152" y1="844" x2="280" y2="844" stroke="#dff7f7" stroke-width="2" opacity="0.4"/>
+         <line x1="152" y1="862" x2="240" y2="862" stroke="#dff7f7" stroke-width="2" opacity="0.25"/>
+  <g transform="translate(430 190) scale(0.72)">
+        <g transform="translate(60 60)">
+          <path d="M 0 420 C 140 300 250 520 390 400 S 650 280 800 420 S 960 540 1040 380" stroke="#dff7f7" fill="none" stroke-width="4" opacity="0.85"/>
+          <path d="M 0 470 C 140 350 250 570 390 450 S 650 330 800 470 S 960 590 1040 430" stroke="#dff7f7" fill="none" stroke-width="3" opacity="0.55"/>
+          <path d="M 0 520 C 140 400 250 620 390 500 S 650 380 800 520 S 960 640 1040 480" stroke="#dff7f7" fill="none" stroke-width="3" opacity="0.35"/>
+          <path d="M 0 570 C 140 450 250 670 390 550 S 650 430 800 570 S 960 690 1040 530" stroke="#dff7f7" fill="none" stroke-width="3" opacity="0.2"/>
+          <circle cx="390" cy="400" r="14" fill="#4fd1c5"/>
+          <line x1="390" y1="150" x2="390" y2="720" stroke="#4fd1c5" stroke-width="2" stroke-dasharray="6 10" opacity="0.65"/>
+          <rect x="680" y="120" width="230" height="100" fill="#0c2a36" stroke="#dff7f7" stroke-width="2"/>
+          <line x1="704" y1="156" x2="884" y2="156" stroke="#4fd1c5" stroke-width="5"/>
+          <line x1="704" y1="184" x2="840" y2="184" stroke="#dff7f7" stroke-width="2" opacity="0.45"/>
+        </g></g>
+  <text x="430" y="880" fill="#dff7f7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.55">SAMPLE INTERFACE STUDY / 06.1 — NOT A CUSTOMER DATASET</text>
+  <line x1="430" y1="846" x2="1490" y2="846" stroke="#dff7f7" stroke-width="1" opacity="0.3"/>
+</svg>

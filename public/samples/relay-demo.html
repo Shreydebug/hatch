@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Relay — sample retry simulator</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1b2b;
+      --panel: #10263b;
+      --line: #2a4b6b;
+      --ink: #e9f2f7;
+      --muted: #8ba8bf;
+      --signal: #3d8bfd;
+      --ok: #9fe870;
+      --bad: #ff8a7a;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --sans: Inter, ui-sans-serif, system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      background-image: linear-gradient(rgba(233,242,247,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(233,242,247,.035) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+    header {
+      display: flex; justify-content: space-between; gap: 16px;
+      padding: 18px 28px; border-bottom: 1px solid var(--line);
+      font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+    }
+    header strong { color: var(--ink); font-weight: 500; }
+    main { max-width: 1080px; margin: 0 auto; padding: 48px 28px 64px; }
+    h1 { margin: 0; font-size: clamp(42px, 7vw, 88px); line-height: .92; letter-spacing: -.06em; font-weight: 600; }
+    h1 em { font-family: Georgia, serif; font-weight: 400; letter-spacing: -.04em; }
+    .lede { max-width: 640px; color: var(--muted); font-size: 15px; line-height: 1.65; margin: 22px 0 34px; }
+    .badge { display: inline-block; margin-bottom: 22px; padding: 6px 9px; border: 1px solid var(--line); color: var(--signal); font-family: var(--mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+    .grid { display: grid; grid-template-columns: minmax(280px, .8fr) minmax(320px, 1.2fr); gap: 20px; align-items: start; }
+    form, .log { background: var(--panel); border: 1px solid var(--line); padding: 20px; }
+    .panel-title { margin: 0 0 16px; font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+    label { display: block; margin: 0 0 14px; font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+    label span { display: block; margin-bottom: 6px; }
+    input, select { width: 100%; height: 42px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); padding: 0 11px; font-family: var(--mono); font-size: 13px; border-radius: 0; }
+    input:focus, select:focus { outline: 2px solid var(--signal); outline-offset: 1px; }
+    button { width: 100%; height: 44px; border: 1px solid var(--signal); background: var(--signal); color: #06111c; font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; cursor: pointer; }
+    button:hover { filter: brightness(1.08); }
+    .log ol { list-style: none; margin: 0; padding: 0; min-height: 286px; }
+    .log li { display: grid; grid-template-columns: 78px 1fr auto; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: 12px; animation: in 180ms ease both; }
+    .log li:last-child { border-bottom: 0; }
+    .log .attempt { color: var(--muted); }
+    .log .status-ok { color: var(--ok); }
+    .log .status-bad { color: var(--bad); }
+    .log .empty { color: var(--muted); font-family: var(--mono); font-size: 12px; line-height: 1.6; }
+    .log .summary { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); font-family: var(--mono); font-size: 12px; color: var(--muted); line-height: 1.6; }
+    footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-family: var(--mono); font-size: 10px; letter-spacing: .08em; line-height: 1.8; text-transform: uppercase; }
+    @keyframes in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+    @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } main { padding-top: 34px; } }
+  </style>
+</head>
+<body>
+  <header><span><strong>HATCH / SAMPLE</strong> · Relay</span><span>Static demo · no network</span></header>
+  <main>
+    <span class="badge">Sample demo / retry simulator</span>
+    <h1>Retries with <em>receipts.</em></h1>
+    <p class="lede">A small, honest simulation of Relay's delivery policy. Nothing is sent over the network. Change the failure rate and watch the backoff schedule produce a delivery log you can reason about.</p>
+    <div class="grid">
+      <form id="relay-form">
+        <h2 class="panel-title">Delivery policy</h2>
+        <label><span>Endpoint</span><input value="https://api.example.dev/hooks/build" readonly></label>
+        <label><span>Max attempts</span><input id="attempts" type="number" min="1" max="8" value="5"></label>
+        <label><span>Failure rate (%)</span><input id="failure" type="number" min="0" max="100" value="55"></label>
+        <label><span>Base delay (seconds)</span><input id="base" type="number" min="1" max="60" value="2"></label>
+        <button type="submit">Run simulation</button>
+      </form>
+      <section class="log" aria-live="polite">
+        <h2 class="panel-title">Delivery log</h2>
+        <ol id="log"><li class="empty">No attempts yet. Run the simulation to see the retry schedule.</li></ol>
+        <div class="summary" id="summary">The relay persists the event before the first attempt, so a crash cannot lose it.</div>
+      </section>
+    </div>
+    <footer>Simulation only. No webhooks are sent, no accounts exist, and no data leaves this page. Relay is sample content in HATCH; the real project would run its own service.</footer>
+  </main>
+  <script>
+    (function () {
+      var form = document.getElementById("relay-form");
+      var log = document.getElementById("log");
+      var summary = document.getElementById("summary");
+      var timers = [];
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        timers.forEach(clearTimeout);
+        timers = [];
+        log.innerHTML = "";
+        var attempts = Math.max(1, Math.min(8, Number(document.getElementById("attempts").value) || 5));
+        var failure = Math.max(0, Math.min(100, Number(document.getElementById("failure").value) || 0));
+        var base = Math.max(1, Math.min(60, Number(document.getElementById("base").value) || 2));
+        var delivered = false;
+        var delay = 0;
+        for (var i = 1; i <= attempts; i += 1) {
+          var failed = Math.random() * 100 < failure;
+          if (i > 1) delay = base * Math.pow(2, i - 2);
+          (function (attempt, failed, delay) {
+            var timer = setTimeout(function () {
+              var li = document.createElement("li");
+              li.innerHTML = '<span class="attempt">attempt ' + attempt + '</span><span>' + (failed ? "delivery failed" : "delivered") + '</span><span class="' + (failed ? "status-bad" : "status-ok") + '">' + (failed ? "retry" : "200 OK") + '</span>';
+              log.appendChild(li);
+              if (!failed) {
+                delivered = true;
+                summary.textContent = "Delivered on attempt " + attempt + ". The delivery log keeps the attempt history and the final response.";
+              } else if (attempt === attempts) {
+                summary.textContent = "All " + attempts + " attempts failed. The event stays in the dead-letter queue with the full attempt history.";
+              }
+            }, delay * 120);
+            timers.push(timer);
+          })(i, failed, delay);
+          if (!failed) break;
+        }
+        summary.textContent = "Simulating " + attempts + " attempt" + (attempts === 1 ? "" : "s") + " at a " + failure + "% failure rate…";
+        setTimeout(function () {
+          if (!delivered && log.children.length === attempts) {
+            summary.textContent = "All " + attempts + " attempts failed. The event stays in the dead-letter queue with the full attempt history.";
+          }
+        }, 4000);
+      });
+    })();
+  </script>
+</body>
+</html>

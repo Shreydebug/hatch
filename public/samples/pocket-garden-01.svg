@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="shot-title-pocket-garden-1">
+  <title id="shot-title-pocket-garden-1">Sample interface study 1 for Pocket Garden</title>
+  <rect width="1600" height="1000" fill="#e4e9d7"/>
+  <rect x="70" y="70" width="1460" height="860" fill="#f2f5e9" stroke="#1f2b1c" stroke-width="2"/>
+  <rect x="70" y="70" width="1460" height="58" fill="#1f2b1c"/>
+  <circle cx="104" cy="99" r="7" fill="#e4e9d7" opacity="0.8"/>
+  <circle cx="128" cy="99" r="7" fill="#e4e9d7" opacity="0.55"/>
+  <circle cx="152" cy="99" r="7" fill="#e4e9d7" opacity="0.35"/>
+  <text x="196" y="105" fill="#e4e9d7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="3" opacity="0.9">POCKET GARDEN / SAMPLE VIEW 01</text>
+  <text x="1496" y="105" text-anchor="end" fill="#e4e9d7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.6">HATCH</text>
+  <rect x="70" y="128" width="300" height="802" fill="#c9d3b4" stroke="#1f2b1c" stroke-width="2"/>
+         <line x1="104" y1="188" x2="320" y2="188" stroke="#1f2b1c" stroke-width="4" opacity="0.7"/>
+         <line x1="104" y1="226" x2="270" y2="226" stroke="#1f2b1c" stroke-width="2" opacity="0.35"/>
+         <line x1="104" y1="258" x2="290" y2="258" stroke="#1f2b1c" stroke-width="2" opacity="0.35"/>
+         <line x1="104" y1="290" x2="240" y2="290" stroke="#1f2b1c" stroke-width="2" opacity="0.35"/>
+         <rect x="104" y="350" width="228" height="64" fill="#6f8f4a" opacity="0.9"/>
+         <line x1="126" y1="382" x2="300" y2="382" stroke="#e4e9d7" stroke-width="4"/>
+         <line x1="104" y1="470" x2="300" y2="470" stroke="#1f2b1c" stroke-width="2" opacity="0.3"/>
+         <line x1="104" y1="504" x2="260" y2="504" stroke="#1f2b1c" stroke-width="2" opacity="0.3"/>
+         <line x1="104" y1="538" x2="286" y2="538" stroke="#1f2b1c" stroke-width="2" opacity="0.3"/>
+         <circle cx="120" cy="850" r="18" fill="#6f8f4a"/>
+         <line x1="152" y1="844" x2="280" y2="844" stroke="#1f2b1c" stroke-width="2" opacity="0.4"/>
+         <line x1="152" y1="862" x2="240" y2="862" stroke="#1f2b1c" stroke-width="2" opacity="0.25"/>
+  <g transform="translate(430 190) scale(0.72)">
+        <g transform="translate(100 40)">
+          <circle cx="300" cy="300" r="170" fill="#c9d3b4" opacity="0.65"/>
+          <circle cx="540" cy="260" r="130" fill="#6f8f4a" opacity="0.85"/>
+          <circle cx="680" cy="400" r="190" fill="#f2f5e9" stroke="#1f2b1c" stroke-width="2"/>
+          <path d="M 300 620 C 300 470 310 380 300 300" stroke="#1f2b1c" fill="none" stroke-width="4"/>
+          <path d="M 540 620 C 540 430 550 350 540 260" stroke="#1f2b1c" fill="none" stroke-width="4"/>
+          <path d="M 680 620 C 680 500 690 450 680 400" stroke="#1f2b1c" fill="none" stroke-width="4"/>
+          <path d="M 300 480 C 220 440 210 370 300 390" stroke="#1f2b1c" fill="none" stroke-width="3" opacity="0.7"/>
+          <path d="M 540 440 C 630 400 640 330 550 350" stroke="#1f2b1c" fill="none" stroke-width="3" opacity="0.7"/>
+          <path d="M 680 520 C 590 490 580 420 670 440" stroke="#1f2b1c" fill="none" stroke-width="3" opacity="0.7"/>
+          <line x1="220" y1="640" x2="780" y2="640" stroke="#1f2b1c" stroke-width="3" opacity="0.5"/>
+          <rect x="620" y="120" width="220" height="88" fill="#e4e9d7" stroke="#1f2b1c" stroke-width="2"/>
+          <line x1="644" y1="154" x2="814" y2="154" stroke="#6f8f4a" stroke-width="5"/>
+          <line x1="644" y1="182" x2="780" y2="182" stroke="#1f2b1c" stroke-width="2" opacity="0.4"/>
+        </g></g>
+  <text x="430" y="880" fill="#1f2b1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.55">SAMPLE INTERFACE STUDY / 07.1 — NOT A CUSTOMER DATASET</text>
+  <line x1="430" y1="846" x2="1490" y2="846" stroke="#1f2b1c" stroke-width="1" opacity="0.3"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="cover-title-threshold">
+  <title id="cover-title-threshold">Sample cover for Threshold</title>
+  <rect width="1600" height="1000" fill="#f2e34a"/>
+  <line x1="0" y1="0" x2="0" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="80" y1="0" x2="80" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="160" y1="0" x2="160" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="240" y1="0" x2="240" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="320" y1="0" x2="320" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="400" y1="0" x2="400" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="480" y1="0" x2="480" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="560" y1="0" x2="560" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="640" y1="0" x2="640" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="720" y1="0" x2="720" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="800" y1="0" x2="800" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="880" y1="0" x2="880" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="960" y1="0" x2="960" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="1040" y1="0" x2="1040" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="1120" y1="0" x2="1120" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="1200" y1="0" x2="1200" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="1280" y1="0" x2="1280" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="1360" y1="0" x2="1360" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="1440" y1="0" x2="1440" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="1520" y1="0" x2="1520" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="1600" y1="0" x2="1600" y2="1000" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="0" y1="0" x2="1600" y2="0" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="0" y1="80" x2="1600" y2="80" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="0" y1="160" x2="1600" y2="160" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="0" y1="240" x2="1600" y2="240" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="0" y1="320" x2="1600" y2="320" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="0" y1="400" x2="1600" y2="400" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="0" y1="480" x2="1600" y2="480" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="0" y1="560" x2="1600" y2="560" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="0" y1="640" x2="1600" y2="640" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="0" y1="720" x2="1600" y2="720" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="0" y1="800" x2="1600" y2="800" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="0" y1="880" x2="1600" y2="880" stroke="#121212" stroke-width="1" opacity="0.06"/><line x1="0" y1="960" x2="1600" y2="960" stroke="#121212" stroke-width="1" opacity="0.06"/>
+  <line x1="520" y1="90" x2="520" y2="910" stroke="#121212" stroke-width="1" opacity="0.22"/>
+  <g transform="translate(560 170)">
+        <g transform="translate(100 40)">
+          <rect x="170" y="80" width="520" height="640" fill="#faf37a" stroke="#121212" stroke-width="3"/>
+          <rect x="250" y="160" width="360" height="480" fill="#f2e34a" stroke="#121212" stroke-width="3"/>
+          <rect x="310" y="220" width="240" height="360" fill="#121212" opacity="0.9"/>
+          <rect x="350" y="260" width="160" height="280" fill="#faf37a"/>
+          <line x1="430" y1="220" x2="430" y2="580" stroke="#121212" stroke-width="3"/>
+          <circle cx="650" cy="400" r="9" fill="#121212"/>
+          <path d="M 740 150 L 900 150 L 900 610 L 740 610" stroke="#121212" fill="none" stroke-width="3" opacity="0.55"/>
+          <line x1="740" y1="150" x2="740" y2="610" stroke="#121212" stroke-width="2" stroke-dasharray="8 10" opacity="0.5"/>
+          <rect x="760" y="470" width="190" height="90" fill="#e2d33e" stroke="#121212" stroke-width="2"/>
+          <line x1="784" y1="504" x2="920" y2="504" stroke="#121212" stroke-width="4"/>
+          <line x1="784" y1="532" x2="890" y2="532" stroke="#121212" stroke-width="2" opacity="0.45"/>
+        </g></g>
+  <g transform="translate(96 76)">
+    <path d="M 0 0 L 34 0 M 0 0 L 0 34" stroke="#121212" stroke-width="2"/>
+    <path d="M 34 34 L 34 0 M 34 34 L 0 34" stroke="#121212" stroke-width="2" opacity="0.35"/>
+    <circle cx="17" cy="17" r="3" fill="#121212"/>
+  </g>
+  <text x="150" y="102" fill="#121212" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" letter-spacing="5" opacity="0.72">HATCH / SAMPLE 09</text>
+  <text x="1496" y="102" text-anchor="end" fill="#121212" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3" opacity="0.5">NOT USER UPLOADED</text>
+  <text x="96" y="800" fill="#121212" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="600" letter-spacing="-4">Threshold</text>
+  <text x="100" y="858" fill="#121212" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" opacity="0.82">Test the edge of focus.</text>
+  <line x1="96" y1="900" x2="470" y2="900" stroke="#121212" stroke-width="1" opacity="0.35"/>
+  <text x="96" y="936" fill="#121212" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3" opacity="0.5">BUILD. SHARE. EVOLVE.</text>
+</svg>
