@@ -1,5 +1,11 @@
 # HATCH
 
+## Engineering overview
+
+Independent undergraduate software engineering project. The main design problem is preserving a project's development history while allowing its current state to evolve. Immutable published snapshots, explicit ranking rules, server-side validation and persistent feedback provide a concrete implementation of that workflow.
+
+For technical review, start with the core loop, ranking, project layout and verification sections below. The application is intended for local evaluation; no live deployment is claimed. Verification results are historical project records, not a new independent audit.
+
 HATCH is a developer community for sharing, testing, reviewing, and iterating on projects. It is built around the honest middle of the process: an idea, a rough prototype, a beta asking for a specific kind of feedback, and the next version that answers it.
 
 The app is a production-minded Next.js reference implementation, not a hosted service. It has real authentication, MongoDB persistence, uploads, moderation, URL-driven discovery, and immutable project iterations. The interface uses a monochrome editorial system with a serif display accent; project artwork is allowed to carry color.
