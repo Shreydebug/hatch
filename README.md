@@ -14,7 +14,23 @@ Last verified: **27 October 2026** with Node **22.14.0**.
 
 ---
 
+## Application screenshots
+
+Four views of the HATCH interface from the local application. These screenshots illustrate the interface; they are not evidence of a live deployment or real community activity.
+
+![HATCH interface screenshot 1](hatch%20screenshots/Screenshot%202026-12-14%20184116.png)
+
+| Interface view 2 | Interface view 3 |
+| --- | --- |
+| ![HATCH interface screenshot 2](hatch%20screenshots/Screenshot%202026-12-14%20184316.png) | ![HATCH interface screenshot 3](hatch%20screenshots/Screenshot%202026-12-14%20211951.png) |
+
+![HATCH interface screenshot 4](hatch%20screenshots/Screenshot%202026-12-14%20212209.png)
+
+---
+
 ## Contents
+
+- [Application screenshots](#application-screenshots)
 
 - [What is implemented](#what-is-implemented)
 - [Stack](#stack)
